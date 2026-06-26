@@ -1,0 +1,6 @@
+{
+  "name": "AI Chatbot",
+  "description": "A visually polished AI chatbot styled with generous spacing, supporting text conversations, image analysis, persistent sessions, and custom personas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
